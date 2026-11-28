@@ -1,6 +1,6 @@
 # C Terminal Games
 
-Fifty independent console games written in C11. The games supplement the compiler-design examples and demonstrate recursion, game-state design, arrays, search, validation, and terminal input handling.
+Fifty-five independent console games written in C11. The games supplement the compiler-design examples and demonstrate recursion, game-state design, arrays, search, validation, and terminal input handling.
 
 | Game | Source | Main concepts |
 |---|---|---|
@@ -265,3 +265,21 @@ bash tests/test_games_46_50.sh
 ```
 
 The C/C++ CI workflow remains removed.
+
+## New games 51–55
+
+Five new C11 terminal games extend the collection to **55**:
+
+- [Switch Maze](51_switch_maze.c): collect a key and unlock a door
+- [Arithmetic Duel](52_arithmetic_duel.c): solve five arithmetic challenges
+- [Graph Path Challenge](53_graph_path_challenge.c): navigate a graph to the goal
+- [Caesar Cipher Challenge](54_caesar_cipher_game.c): decode three encrypted terms
+- [Mini Roguelike](55_mini_roguelike.c): choose actions in a small dungeon
+
+See the [games 51–55 guide](README_51_55.md) and run the manual tests:
+
+```bash
+bash tests/test_games_51_55.sh
+```
+
+The removed C/C++ CI workflow has not been recreated.
