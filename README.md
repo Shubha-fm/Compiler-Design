@@ -1,6 +1,6 @@
 # Compiler Design Programs in C
 
-A collection of **315 numbered C programs**, **12 additional parser examples**, and **50 playable C terminal games** for learning programming, compiler construction, and algorithms. Topics include lexical analysis, automata, grammars, top-down and bottom-up parsing, intermediate code generation, optimization, and introductory code analysis.
+A collection of **320 numbered C programs**, **12 additional parser examples**, and **55 playable C terminal games** for learning programming, compiler construction, and algorithms. Topics include lexical analysis, automata, grammars, top-down and bottom-up parsing, intermediate code generation, optimization, and introductory code analysis.
 
 > **Educational scope:** Each program is a standalone example. Several use fixed grammars or demonstrate a single transformation. This repository is not a complete C compiler or a general-purpose parser-generator toolkit.
 
@@ -696,3 +696,34 @@ bash tests/test_programs_311_315.sh
 ```
 
 All earlier examples are preserved. The removed C/C++ CI workflow has not been restored.
+
+## Latest additions: games 51–55 and compiler programs 316–320
+
+This update adds five playable C11 games and five compiler-design examples, plus documentation and ten sample checks for each group.
+
+### Games 51–55
+
+- [Switch Maze](games/51_switch_maze.c): key-and-door maze challenge
+- [Arithmetic Duel](games/52_arithmetic_duel.c): five arithmetic problems
+- [Graph Path Challenge](games/53_graph_path_challenge.c): graph traversal game
+- [Caesar Cipher Challenge](games/54_caesar_cipher_game.c): word-decoding puzzle
+- [Mini Roguelike](games/55_mini_roguelike.c): short branching dungeon adventure
+
+[Games guide](games/README_51_55.md) | [Games test script](tests/test_games_51_55.sh)
+
+### Compiler design programs 316–320
+
+- [Delimiter balance checker](programs/316_delimiter_balance_checker.c)
+- [NFA epsilon closure](programs/317_nfa_epsilon_closure.c)
+- [CFG dominator sets](programs/318_cfg_dominator_sets.c)
+- [Local copy propagation](programs/319_local_copy_propagation.c)
+- [Three-address interpreter](programs/320_three_address_interpreter.c)
+
+[Compiler guide](programs/README_316_320.md) | [Compiler test script](tests/test_programs_316_320.sh)
+
+```bash
+bash tests/test_games_51_55.sh
+bash tests/test_programs_316_320.sh
+```
+
+Tests require manual execution. Previous programs and games remain preserved, and the removed C/C++ CI workflow remains removed.
