@@ -1,6 +1,6 @@
 # C Terminal Games
 
-Fifty-five independent console games written in C11. The games supplement the compiler-design examples and demonstrate recursion, game-state design, arrays, search, validation, and terminal input handling.
+Sixty independent console games written in C11. The games supplement the compiler-design examples and demonstrate recursion, game-state design, arrays, search, validation, and terminal input handling.
 
 | Game | Source | Main concepts |
 |---|---|---|
@@ -283,3 +283,21 @@ bash tests/test_games_51_55.sh
 ```
 
 The removed C/C++ CI workflow has not been recreated.
+
+## New games 56–60
+
+Five additional C11 terminal games bring the collection to **60 games**:
+
+- [56 River Crossing](56_river_crossing.c): safely transport a wolf, goat and cabbage
+- [57 Knight Move Challenge](57_knight_move_challenge.c): reach a chessboard target in four moves
+- [58 21 Sticks](58_twenty_one_sticks.c): play a strategy game against the computer
+- [59 Word Grid Hunt](59_word_grid_hunt.c): find words via adjacent grid cells
+- [60 Switches Maze](60_maze_switches.c): activate switches to unlock the exit
+
+See the [games 56–60 guide](README_56_60.md) for controls and build instructions.
+
+```bash
+bash tests/test_games_56_60.sh
+```
+
+The removed C/C++ CI workflow has not been restored.
