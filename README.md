@@ -1,6 +1,6 @@
 # Compiler Design Programs in C
 
-A collection of **320 numbered C programs**, **12 additional parser examples**, and **55 playable C terminal games** for learning programming, compiler construction, and algorithms. Topics include lexical analysis, automata, grammars, top-down and bottom-up parsing, intermediate code generation, optimization, and introductory code analysis.
+A collection of **325 numbered C programs**, **12 additional parser examples**, and **60 playable C terminal games** for learning programming, compiler construction, and algorithms. Topics include lexical analysis, automata, grammars, top-down and bottom-up parsing, intermediate code generation, optimization, and introductory code analysis.
 
 > **Educational scope:** Each program is a standalone example. Several use fixed grammars or demonstrate a single transformation. This repository is not a complete C compiler or a general-purpose parser-generator toolkit.
 
@@ -727,3 +727,36 @@ bash tests/test_programs_316_320.sh
 ```
 
 Tests require manual execution. Previous programs and games remain preserved, and the removed C/C++ CI workflow remains removed.
+
+## Latest additions: games 56–60 and compiler programs 321–325
+
+This batch adds five C11 terminal games and five compiler-design examples, with two sample test scripts.
+
+### New games
+
+- [56 River Crossing](games/56_river_crossing.c): solve a constrained transport puzzle
+- [57 Knight Move Challenge](games/57_knight_move_challenge.c): find a chess knight route
+- [58 21 Sticks](games/58_twenty_one_sticks.c): subtraction game against a computer
+- [59 Word Grid Hunt](games/59_word_grid_hunt.c): find words via adjacency search
+- [60 Switches Maze](games/60_maze_switches.c): collect objectives to open an exit
+
+[Game guide](games/README_56_60.md) | [Game test script](tests/test_games_56_60.sh)
+
+### New compiler programs
+
+- [321 Character literal validation](programs/321_lexer_character_literal.c)
+- [322 DFA distinguishability table](programs/322_dfa_minimization_table.c)
+- [323 CFG postdominator sets](programs/323_cfg_postdominator_sets.c)
+- [324 IR algebraic simplification](programs/324_ir_algebraic_identities.c)
+- [325 Recursive-descent arithmetic parser](programs/325_recursive_descent_expression.c)
+
+[Compiler program guide](programs/README_321_325.md) | [Compiler test script](tests/test_programs_321_325.sh)
+
+Run the sample scripts locally:
+
+```bash
+bash tests/test_games_56_60.sh
+bash tests/test_programs_321_325.sh
+```
+
+These examples use bounded educational inputs. Existing code is preserved; the deleted C/C++ CI workflow has not been restored.
