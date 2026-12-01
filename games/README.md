@@ -1,6 +1,6 @@
 # C Terminal Games
 
-Sixty independent console games written in C11. The games supplement the compiler-design examples and demonstrate recursion, game-state design, arrays, search, validation, and terminal input handling.
+Sixty-five independent console games written in C11. The games supplement the compiler-design examples and demonstrate recursion, game-state design, arrays, search, validation, and terminal input handling.
 
 | Game | Source | Main concepts |
 |---|---|---|
@@ -301,3 +301,21 @@ bash tests/test_games_56_60.sh
 ```
 
 The removed C/C++ CI workflow has not been restored.
+
+## Games 61–65
+
+Five new C11 terminal games extend the collection to **65**:
+
+- [61 Four in a Row 4×4](61_four_in_a_row_4x4.c): two-player falling-piece strategy
+- [62 Traffic Light Puzzle](62_traffic_light_puzzle.c): finite-state sequencing
+- [63 Word Chain](63_word_chain.c): connect words by single-letter changes
+- [64 Stack Puzzle](64_stack_puzzle.c): complete a LIFO sorting challenge
+- [65 Dungeon Keys](65_dungeon_keys.c): acquire keys to unlock a treasure
+
+See the [games 61–65 guide](README_61_65.md) for controls and examples.
+
+```bash
+bash tests/test_games_61_65.sh
+```
+
+The C/C++ CI workflow remains removed.
