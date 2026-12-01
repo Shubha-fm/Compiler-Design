@@ -1,6 +1,6 @@
 # Compiler Design Programs in C
 
-A collection of **325 numbered C programs**, **12 additional parser examples**, and **60 playable C terminal games** for learning programming, compiler construction, and algorithms. Topics include lexical analysis, automata, grammars, top-down and bottom-up parsing, intermediate code generation, optimization, and introductory code analysis.
+A collection of **330 numbered C programs**, **12 additional parser examples**, and **65 playable C terminal games** for learning programming, compiler construction, and algorithms. Topics include lexical analysis, automata, grammars, top-down and bottom-up parsing, intermediate code generation, optimization, and introductory code analysis.
 
 > **Educational scope:** Each program is a standalone example. Several use fixed grammars or demonstrate a single transformation. This repository is not a complete C compiler or a general-purpose parser-generator toolkit.
 
@@ -760,3 +760,34 @@ bash tests/test_programs_321_325.sh
 ```
 
 These examples use bounded educational inputs. Existing code is preserved; the deleted C/C++ CI workflow has not been restored.
+
+## Latest additions: games 61–65 and compiler programs 326–330
+
+This update includes five standalone C11 terminal games, five compiler-design examples, two topic guides, and twenty sample test checks.
+
+### Games 61–65
+
+- [61 Four in a Row 4×4](games/61_four_in_a_row_4x4.c): two-player falling-piece strategy
+- [62 Traffic Light Puzzle](games/62_traffic_light_puzzle.c): finite-state sequencing
+- [63 Word Chain](games/63_word_chain.c): word-by-word transformations
+- [64 Stack Puzzle](games/64_stack_puzzle.c): last-in-first-out mechanics
+- [65 Dungeon Keys](games/65_dungeon_keys.c): state flags and unlocking
+
+[Games guide](games/README_61_65.md) | [Games sample checks](tests/test_games_61_65.sh)
+
+### Compiler programs 326–330
+
+- [326 Keyword versus identifier classification](programs/326_lexer_keyword_vs_identifier.c)
+- [327 Binary NFA subset acceptance](programs/327_nfa_binary_subset_accept.c)
+- [328 Grammar nullable fixed point](programs/328_grammar_nullable_fixedpoint.c)
+- [329 CFG dominance query](programs/329_cfg_edge_dominance.c)
+- [330 Three-address peephole optimizer](programs/330_tac_peephole_optimizer.c)
+
+[Compiler programs guide](programs/README_326_330.md) | [Compiler sample checks](tests/test_programs_326_330.sh)
+
+```bash
+bash tests/test_games_61_65.sh
+bash tests/test_programs_326_330.sh
+```
+
+Prior source files remain unchanged. The C/C++ GitHub Actions CI workflow remains removed. The new test scripts are for manual execution.
