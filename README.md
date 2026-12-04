@@ -1,6 +1,6 @@
 # Compiler Design Programs in C
 
-A collection of **330 numbered C programs**, **12 additional parser examples**, and **65 playable C terminal games** for learning programming, compiler construction, and algorithms. Topics include lexical analysis, automata, grammars, top-down and bottom-up parsing, intermediate code generation, optimization, and introductory code analysis.
+A collection of **335 numbered C programs**, **12 additional parser examples**, and **70 playable C terminal games** for learning programming, compiler construction, and algorithms. Topics include lexical analysis, automata, grammars, top-down and bottom-up parsing, intermediate code generation, optimization, and introductory code analysis.
 
 > **Educational scope:** Each program is a standalone example. Several use fixed grammars or demonstrate a single transformation. This repository is not a complete C compiler or a general-purpose parser-generator toolkit.
 
@@ -791,3 +791,34 @@ bash tests/test_programs_326_330.sh
 ```
 
 Prior source files remain unchanged. The C/C++ GitHub Actions CI workflow remains removed. The new test scripts are for manual execution.
+
+## Latest additions: games 66–70 and compiler programs 331–335
+
+Ten new C11 source files expand the repository to 335 numbered compiler programs, 12 supplemental parser examples, and 70 terminal games.
+
+### Games 66–70
+
+- [66 Mini 2048](games/66_mini_2048.c): compact tile merging
+- [67 Compiler Hangman](games/67_hangman_compiler.c): word guessing
+- [68 Minesweeper 4×4](games/68_minesweeper_4x4.c): mine-count puzzle
+- [69 Logic Gate Challenge](games/69_logic_gate_challenge.c): Boolean logic quiz
+- [70 Shortest Path Adventure](games/70_shortest_path_adventure.c): weighted-graph navigation
+
+[Game guide](games/README_66_70.md) | [Game test script](tests/test_games_66_70.sh)
+
+### Compiler programs 331–335
+
+- [331 Arithmetic expression parsing and evaluation](programs/331_precedence_climbing_eval.c)
+- [332 DFA language equivalence using a product graph](programs/332_dfa_equivalence_product.c)
+- [333 Straight-line TAC liveness trace](programs/333_tac_liveness_sets.c)
+- [334 Shift/reduce parentheses trace](programs/334_shift_reduce_parentheses.c)
+- [335 Straight-line reaching definitions](programs/335_reaching_definitions.c)
+
+[Compiler guide](programs/README_331_335.md) | [Compiler test script](tests/test_programs_331_335.sh)
+
+```bash
+bash tests/test_games_66_70.sh
+bash tests/test_programs_331_335.sh
+```
+
+The scripts run manually and are not substitutes for broader verification. Existing code remains intact, and the deleted C/C++ GitHub Actions workflow has not been restored.
