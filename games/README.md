@@ -1,6 +1,6 @@
 # C Terminal Games
 
-Sixty-five independent console games written in C11. The games supplement the compiler-design examples and demonstrate recursion, game-state design, arrays, search, validation, and terminal input handling.
+Seventy independent console games written in C11. The games supplement the compiler-design examples and demonstrate recursion, game-state design, arrays, search, validation, and terminal input handling.
 
 | Game | Source | Main concepts |
 |---|---|---|
@@ -319,3 +319,21 @@ bash tests/test_games_61_65.sh
 ```
 
 The C/C++ CI workflow remains removed.
+
+## Games 66–70
+
+Five new terminal C games extend the collection to **70**:
+
+- [66 Mini 2048](66_mini_2048.c): merge tiles in a compact deterministic puzzle
+- [67 Compiler Hangman](67_hangman_compiler.c): guess a programming term
+- [68 Mini Minesweeper](68_minesweeper_4x4.c): uncover safe grid cells
+- [69 Logic Gate Challenge](69_logic_gate_challenge.c): practice Boolean expressions
+- [70 Shortest Path Adventure](70_shortest_path_adventure.c): navigate a weighted graph
+
+Read the [new game instructions](README_66_70.md) and run the manual sample checks:
+
+```bash
+bash tests/test_games_66_70.sh
+```
+
+The previously removed C/C++ GitHub Actions workflow remains removed.
